@@ -1,0 +1,38 @@
+{
+  "bundle_format_version": 1,
+  "checkpoint": "fusion4.pt",
+  "checkpoint_sha256": "1cd98f1b699ae31e0df40dc29e57e0af2fbd5f522698ea6f86d062b00990719b",
+  "model": {
+    "numeric_features": 70,
+    "category_cardinalities": [
+      7,
+      6,
+      1100,
+      1086,
+      630
+    ],
+    "image_width": 768,
+    "image_tokens": 17,
+    "text_embedding_width": 768,
+    "text_svd_width": 64,
+    "text_block_width": 80,
+    "width": 256,
+    "heads": 8,
+    "tabular_layers": 3,
+    "image_layers": 2,
+    "fusion_layers": 4,
+    "dropout": 0.15
+  },
+  "target": {
+    "name": "ypps",
+    "mean": 8.800617278986458,
+    "std": 0.6038809528531717
+  },
+  "provenance": {
+    "model_version": "fusion4-b43d30e6",
+    "dataset_version": "sha256:c19069c86c7f43cd473f7e23f1d4eeae2e62cf16eefff56a1304704a6ef88a45",
+    "source_revision": "c853f1a190cd2a902bd2aef80d0372459c4f754c",
+    "fold": 3,
+    "seed": 1
+  }
+}
